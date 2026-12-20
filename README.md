@@ -6,7 +6,7 @@
 
 A weighted index of the risk that a holder of local currency cannot convert it to US dollars and transfer it abroad.
 
-I am a final-year Philosophy, Politics and Economics student at Warwick. I built this framework to measure transfer and convertibility risk across 18 emerging and frontier markets, and I write country reports from it. The first is on Nigeria, six weeks before its presidential election.
+I am a final-year Philosophy, Politics and Economics student at Warwick. I built this framework to measure transfer and convertibility risk across 18 emerging and frontier markets, and I write country reports from it. The first is on Nigeria, four weeks before its presidential election.
 
 ![Panel scores](assets/panel-scores.png)
 
